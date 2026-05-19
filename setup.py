@@ -11,7 +11,7 @@ setup_params = dict(
     download_url="https://github.com/mathiasbc/pyswiss/tarball/0.0.1",
     packages=['pyswiss'],
     install_requires=[
-        'pytest==2.8.3',
+        'pytest==9.0.3',
     ]
 )
 
